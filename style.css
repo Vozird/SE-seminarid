@@ -1,0 +1,46 @@
+h1 {
+    color: red;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    color: black;
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+}
+
+img {
+  border: 5px solid black;
+  position: relative;
+  left: 50%;
+  background-color: white;
+}
+
+table {
+    background-color: black;
+}
+
+tr{
+    background-color: white;
+}
+
+th{
+    font-weight: bold;
+}
+
+body {
+  background-color: lightgray;
+}
+
+.leht {
+    height: 100vh;
+    box-sizing: border-box;
+}
+.tulp {
+    height: 100%;
+    column-count: 2;
+    column-gap: 2rem;
+    column-fill: balance;
+}
